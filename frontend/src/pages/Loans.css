@@ -1,0 +1,71 @@
+.loans-page { padding-bottom: 80px; }
+
+.calculator-section {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 40px;
+  margin: 48px 0;
+  box-shadow: var(--shadow);
+}
+
+.calculator-section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: var(--primary);
+  margin-bottom: 28px;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.calc-inputs input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  margin-top: 8px;
+}
+
+.calc-result {
+  background: var(--primary);
+  border-radius: 16px;
+  padding: 36px;
+  color: var(--white);
+  text-align: center;
+}
+
+.monthly-payment p { font-size: 13px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.monthly-amount { font-family: 'Cormorant Garamond', serif; font-size: 56px; color: var(--accent); font-weight: 600; }
+.monthly-payment small { font-size: 13px; color: rgba(255,255,255,0.5); }
+
+.calc-breakdown { margin-top: 28px; display: flex; flex-direction: column; gap: 12px; }
+.calc-breakdown div { display: flex; justify-content: space-between; font-size: 14px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.calc-breakdown span { color: rgba(255,255,255,0.6); }
+.calc-breakdown strong { color: var(--white); }
+
+.banks-section { margin-top: 48px; }
+.banks-section h2 { font-family: 'Cormorant Garamond', serif; font-size: 36px; color: var(--primary); margin-bottom: 8px; }
+
+.banks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; margin-top: 32px; }
+
+.bank-card { padding: 28px; }
+.bank-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.bank-name { font-weight: 600; font-size: 15px; color: var(--primary); }
+.bank-rating { font-size: 14px; color: var(--text-muted); }
+.bank-rate { display: flex; align-items: baseline; gap: 8px; margin-bottom: 20px; }
+.rate-num { font-family: 'Cormorant Garamond', serif; font-size: 42px; color: var(--accent); font-weight: 600; }
+.rate-label { font-size: 13px; color: var(--text-muted); }
+.bank-details { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.bank-details div { display: flex; flex-direction: column; background: var(--surface); border-radius: 8px; padding: 10px 14px; }
+.bank-details span { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+.bank-details strong { font-size: 15px; color: var(--primary); }
+.bank-features { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.feature-tag { font-size: 11px; color: var(--text-muted); background: var(--surface); padding: 4px 10px; border-radius: 20px; }
+.bank-actions { display: flex; gap: 10px; }
+
+@media (max-width: 768px) {
+  .calculator-grid { grid-template-columns: 1fr; }
+  .calculator-section { padding: 24px; }
+}

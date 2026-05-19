@@ -1,0 +1,42 @@
+.col-page { padding-bottom: 80px; }
+
+.city-selector { padding: 40px 0 32px; }
+.city-selector h2 { font-family: 'Cormorant Garamond', serif; font-size: 30px; color: var(--primary); margin-bottom: 20px; }
+.city-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.city-chip { padding: 10px 20px; border: 1.5px solid var(--border); border-radius: 50px; background: var(--white); cursor: pointer; font-size: 14px; font-family: 'DM Sans', sans-serif; transition: all 0.2s; color: var(--text); }
+.city-chip:hover { border-color: var(--accent); }
+.city-chip.active { background: var(--primary); color: var(--white); border-color: var(--primary); }
+
+.comparison-table { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; margin-bottom: 40px; }
+.comparison-table table { width: 100%; border-collapse: collapse; }
+.comparison-table th { background: var(--primary); color: var(--white); padding: 16px 20px; font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; text-align: left; }
+.comparison-table th:first-child { width: 180px; }
+.comparison-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); font-size: 14px; }
+.metric-label { font-weight: 500; color: var(--text); }
+.metric-val { font-weight: 600; color: var(--text); position: relative; }
+.metric-val.best { color: #22a355; background: #22a35510; }
+.metric-val.worst { color: #e53; background: #ee553310; }
+.tag-best { font-size: 10px; background: #22a355; color: #fff; padding: 2px 6px; border-radius: 10px; margin-left: 6px; }
+.price-row td { background: var(--surface); }
+
+.city-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+.city-card { padding: 28px; }
+.city-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 8px; }
+.city-card-header h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: var(--primary); }
+.overall-badge { font-size: 12px; padding: 6px 14px; border-radius: 20px; font-weight: 500; }
+.overall-badge.green { background: #22a35520; color: #22a355; }
+.overall-badge.yellow { background: #e9a53020; color: #e9a530; }
+.overall-badge.red { background: #e5333320; color: #e53333; }
+.city-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+.city-stats div { display: flex; flex-direction: column; align-items: center; background: var(--surface); border-radius: 8px; padding: 12px 8px; text-align: center; }
+.city-stats span { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+.city-stats strong { font-size: 15px; color: var(--primary); font-weight: 600; }
+.index-bars { display: flex; flex-direction: column; gap: 10px; }
+.index-bar { display: grid; grid-template-columns: 100px 1fr 40px; align-items: center; gap: 10px; font-size: 13px; color: var(--text-muted); }
+.bar-track { height: 8px; background: var(--surface); border-radius: 4px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 4px; transition: width 0.5s; }
+.bar-val { font-weight: 600; color: var(--text); text-align: right; }
+
+@media (max-width: 768px) {
+  .comparison-table { overflow-x: auto; }
+}
